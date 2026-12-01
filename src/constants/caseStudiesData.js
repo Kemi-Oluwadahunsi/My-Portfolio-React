@@ -1283,7 +1283,7 @@ export const caseStudies = {
     period: '2025 – 2026',
     heroImage: '/images/case-studies/kemory/kemory-hero.webp',
     summary:
-      'Designed and engineered a Medium/Notion/Substack-tier publishing platform for all kinds of writers: a Notion-style block editor with a runnable code sandbox and live embeds, a full authoring workflow (server-side autosave, scheduled publishing, revision history, series), an engagement layer (threaded comments, reactions, bookmarks, follows, in-app and email notifications), a crawler-aware SEO stack, an interactive writer-analytics dashboard, and a role-gated admin back office with moderation and support tooling. Built as a React/TypeScript SPA on an Express/MongoDB API, security-hardened and shipped with automated tests wired to CI.',
+      'Designed and engineered a full-stack publishing platform for writers, combining a Notion-style block editor and secure runnable code sandbox with a complete publishing workflow, community features, crawler-aware SEO, writer analytics, and a growing AI toolkit. Writers can get help with drafts, titles, metadata, code, outlines, image descriptions, and summaries; readers can ask questions about articles, translate posts, and discover related content; admins can review AI usage and moderated comments.',
     problem: {
       title: 'The Challenge',
       description:
@@ -1300,7 +1300,7 @@ export const caseStudies = {
     solution: {
       title: 'The Approach',
       description:
-        'I built Kemory as a React 18 and TypeScript SPA (Vite, Redux Toolkit, TanStack Query) on an Express 5 and MongoDB/Mongoose API, deployed across Vercel (client) and Render (API). The architecture is organized around three loops: write (a TipTap block editor with autosave, scheduling, and revisions), read (an SEO-first, theme-aware reading experience with comments and reactions), and operate (writer analytics plus an admin panel for users, posts, moderation, and support). Rather than a full framework migration, SEO was solved with crawler-detecting edge middleware that serves real OG/JSON-LD HTML to bots while humans keep the SPA. Untrusted reader-run code is isolated in a null-origin sandboxed iframe. Every destructive action is cascade-safe, rate-limited, and covered by tests.',
+        'I built Kemory as a React 18 and TypeScript SPA (Vite, Redux Toolkit, TanStack Query) on an Express 5 and MongoDB/Mongoose API, deployed across Vercel (client) and Render (API). The architecture is organized around three loops: write (a TipTap block editor with autosave, scheduling, revisions, and AI-powered authoring tools), read (an SEO-first, theme-aware experience with comments, reactions, article Q&A, translation, and semantic discovery), and operate (writer analytics plus an admin panel for users, posts, moderation, support, and AI usage). AI access is server-side, quota-controlled for regular users, and covered by a global kill switch; the platform also moderates new and edited comments. Rather than a full framework migration, SEO was solved with crawler-detecting edge middleware that serves real OG/JSON-LD HTML to bots while humans keep the SPA. Untrusted reader-run code is isolated in a null-origin sandboxed iframe. Every destructive action is cascade-safe, rate-limited, and covered by tests.',
       keyDecisions: [
         {
           decision:
@@ -1450,6 +1450,11 @@ export const caseStudies = {
           '/images/case-studies/kemory/my-tickets.webp',
         ],
       },
+      {
+        title: 'AI Writing, Reading & Discovery',
+        description:
+          'AI-powered tools support the full publishing and reading journey: a streaming writing assistant; title, metadata and SEO suggestions; tutorial outlines; code explanations, comments and conversion; image alt-text suggestions; draft reviews; and cached AI summaries. Readers can ask grounded questions about an article, translate posts into 12 languages while preserving markup and code, and find relevant posts through semantic search and personalised recommendations. New and edited comments are checked for abuse, with uncertain cases held for admin review. AI requests are handled server-side, limited to five per day for regular users while admins bypass the daily quota, and can be disabled globally; an admin dashboard reports usage and estimated cost.',
+      },
     ],
     impact: [
       {
@@ -1499,6 +1504,7 @@ export const caseStudies = {
       Services: [
         'Cloudinary (Image CDN)',
         'Resend (Transactional Email)',
+        'AI APIs (Writing, discovery & moderation)',
         'Google & GitHub OAuth',
         'EmailJS (Contact)',
       ],

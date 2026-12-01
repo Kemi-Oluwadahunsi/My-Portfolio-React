@@ -48,7 +48,7 @@ export const portfolioItems = [
     title: 'Kemory',
     img: '/images/case-studies/kemory/kemory-hero.webp',
     description:
-      'Full-stack Medium/Notion/Substack-tier publishing platform with a Notion-style block editor, a runnable null-origin code sandbox, server-side autosave, scheduled publishing, revision history, threaded comments, follows and notifications, crawler-aware SEO, a writer analytics dashboard, and a role-gated admin panel with moderation plus a support ticket inbox backed by a guided in-app chatbot.',
+      'Full-stack publishing platform with a Notion-style block editor, a secure runnable code sandbox, server-side autosave, scheduled publishing, threaded community features, crawler-aware SEO, writer analytics, and an AI toolkit for writing, code explanations, article Q&A, translation, semantic discovery, and comment moderation.',
     stacks: [
       'React',
       'TypeScript',
@@ -60,6 +60,7 @@ export const portfolioItems = [
       'Node.js',
       'Express',
       'MongoDB',
+      'AI APIs',
       'Resend',
       'Cloudinary',
     ],
